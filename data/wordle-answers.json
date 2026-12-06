@@ -538,5 +538,11 @@
     "solution": "cress",
     "print_date": "2026-12-05",
     "days_since_launch": 1995
+  },
+  "2026-12-06": {
+    "id": 1940,
+    "solution": "rally",
+    "print_date": "2026-12-06",
+    "days_since_launch": 1996
   }
 }
