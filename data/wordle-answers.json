@@ -574,5 +574,11 @@
     "solution": "zilch",
     "print_date": "2026-12-11",
     "days_since_launch": 2001
+  },
+  "2026-12-12": {
+    "id": 4656,
+    "solution": "agave",
+    "print_date": "2026-12-12",
+    "days_since_launch": 2002
   }
 }
