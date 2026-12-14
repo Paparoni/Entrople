@@ -586,5 +586,11 @@
     "solution": "remap",
     "print_date": "2026-12-13",
     "days_since_launch": 2003
+  },
+  "2026-12-14": {
+    "id": 864,
+    "solution": "vista",
+    "print_date": "2026-12-14",
+    "days_since_launch": 2004
   }
 }
