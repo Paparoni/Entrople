@@ -592,5 +592,11 @@
     "solution": "vista",
     "print_date": "2026-12-14",
     "days_since_launch": 2004
+  },
+  "2026-12-15": {
+    "id": 1469,
+    "solution": "afire",
+    "print_date": "2026-12-15",
+    "days_since_launch": 2005
   }
 }
