@@ -604,5 +604,11 @@
     "solution": "layup",
     "print_date": "2026-12-16",
     "days_since_launch": 2006
+  },
+  "2026-12-17": {
+    "id": 5163,
+    "solution": "vroom",
+    "print_date": "2026-12-17",
+    "days_since_launch": 2007
   }
 }
