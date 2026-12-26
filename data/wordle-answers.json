@@ -658,5 +658,11 @@
     "solution": "swift",
     "print_date": "2026-12-25",
     "days_since_launch": 2015
+  },
+  "2026-12-26": {
+    "id": 3892,
+    "solution": "react",
+    "print_date": "2026-12-26",
+    "days_since_launch": 2016
   }
 }
