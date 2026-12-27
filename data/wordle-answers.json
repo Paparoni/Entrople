@@ -664,5 +664,11 @@
     "solution": "react",
     "print_date": "2026-12-26",
     "days_since_launch": 2016
+  },
+  "2026-12-27": {
+    "id": 1531,
+    "solution": "guilt",
+    "print_date": "2026-12-27",
+    "days_since_launch": 2017
   }
 }
