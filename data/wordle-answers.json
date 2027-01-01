@@ -694,5 +694,11 @@
     "solution": "shiny",
     "print_date": "2026-12-31",
     "days_since_launch": 2021
+  },
+  "2027-01-01": {
+    "id": 1385,
+    "solution": "lyric",
+    "print_date": "2027-01-01",
+    "days_since_launch": 2022
   }
 }
